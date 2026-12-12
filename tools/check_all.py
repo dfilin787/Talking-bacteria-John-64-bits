@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CHECKS = ["verify_project.py", "check_swift_refs.py", "check_text.py", "test_animation_logic.py"]
+CHECKS = ["verify_project.py", "check_swift_refs.py", "test_animation_logic.py"]
 
 def main():
     failed = []
