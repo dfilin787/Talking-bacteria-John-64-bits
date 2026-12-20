@@ -1,4 +1,5 @@
 # Talking John — 64-bit revival
+Updates & discussions https://t.me/dfilin787_works_github
 
 Восстановленная версия **Talking Bacteria John, John & John** (Outfit7, v1.0.2).
 Оригинал был собран под armv7/armv7s и удалён из App Store, на современной iOS не запускается.
