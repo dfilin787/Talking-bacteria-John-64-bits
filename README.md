@@ -2,6 +2,10 @@
 
 Updates & discussions: https://t.me/dfilin787_works_github
 
+**English** | [Русский](#русский)
+
+---
+
 ## English
 
 A restored version of **Talking Bacteria John, John & John** (Outfit7, v1.0.2).
@@ -94,6 +98,8 @@ Download the ready-to-install IPA either from the CI build artifacts or from [Re
 ---
 
 ## Русский
+
+[↑ Наверх](#talking-john--64-bit-revival) · [English](#english)
 
 Восстановленная версия **Talking Bacteria John, John & John** (Outfit7, v1.0.2).
 Оригинал был собран для armv7/armv7s и удалён из App Store, поэтому не запускается на современной iOS.
